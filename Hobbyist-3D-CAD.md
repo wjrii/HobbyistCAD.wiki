@@ -2,6 +2,7 @@
 * Prices are list.  More useful for an order of magnitude than an exact out of pocket number.
 * Rule of thumb for suites that offer perm license and sub is that the perm license is usually "around-ish" 3x an annual sub.
 * Certain suites aimed at commercial/industrial users are not widely published, but if it's not published, it's probably high.
+* More columns on the right of the table.  Scroll over.
 
 Name | Vendor | Primary license | OS | Topology | Parametric History | Direct Modeling | Assembly | Online Required | US Pricing | Notes | Entry Updated
 -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
