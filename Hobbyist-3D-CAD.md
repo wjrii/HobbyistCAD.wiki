@@ -1,4 +1,4 @@
-* **INFORMATION PROVIDED AS-IS.  USE AS A STARTING POINT, NOT SOMETHING TO RELY ON.**
+* **INFORMATION PROVIDED AS-IS.  USE AS A STARTING POINT, NOT SOMETHING TO RELY ON. _INFO UPDATED JULY 2024_**
 * Prices are list.  More useful for an order of magnitude than an exact out of pocket number.
 * Rule of thumb for suites that offer perm license and sub is that the perm license is usually "around-ish" 3x an annual sub.
 * Certain suites aimed at commercial/industrial users are not widely published, but if it's not published, it's probably high.
